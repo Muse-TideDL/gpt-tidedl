@@ -2,9 +2,9 @@
 
 这里归档 TideDL 的 GPT 开发线，与 [TideDL 主仓库](https://github.com/Muse-TideDL/TideDL) 独立。
 
-- **当前版：[Beta.7（审核版）](https://github.com/Muse-TideDL/gpt-tidedl/releases/tag/v0.2.0-beta.7)**
+- **当前版：[Beta.8](https://github.com/Muse-TideDL/gpt-tidedl/releases/tag/v0.2.0-beta.8)**
 - **旧版：[历史归档（13 个版本）](https://github.com/Muse-TideDL/gpt-tidedl/releases/tag/archive-history)**
-- [28 个附件的 SHA-256 校验表](SHA256SUMS)
+- [30 个附件的 SHA-256 校验表](SHA256SUMS)
 
 | 版本 | 安装包 | 配套源码 |
 |---|---|---|
@@ -14,6 +14,7 @@
 | `alpha.11-studio.3` | [ARM64 APK](https://github.com/Muse-TideDL/gpt-tidedl/releases/download/archive-history/TideDL-alpha.11-studio.3-arm64.apk) | [源码 ZIP](https://github.com/Muse-TideDL/gpt-tidedl/releases/download/archive-history/TideDL-alpha.11-studio.3-source.zip) |
 | `alpha.11-studio.2` | [ARM64 APK](https://github.com/Muse-TideDL/gpt-tidedl/releases/download/archive-history/TideDL-alpha.11-studio.2-arm64.apk) | [源码 ZIP](https://github.com/Muse-TideDL/gpt-tidedl/releases/download/archive-history/TideDL-alpha.11-studio.2-source.zip) |
 | `alpha.11-studio.1` | [ARM64 APK](https://github.com/Muse-TideDL/gpt-tidedl/releases/download/archive-history/TideDL-alpha.11-studio.1-arm64.apk) | [源码补丁 ZIP](https://github.com/Muse-TideDL/gpt-tidedl/releases/download/archive-history/TideDL-Studio-source.zip) |
+| `0.2.0-beta.8` | [ARM64 APK](https://github.com/Muse-TideDL/gpt-tidedl/releases/download/v0.2.0-beta.8/TideDL-0.2.0-beta.8-arm64.apk) | [源码 ZIP](https://github.com/Muse-TideDL/gpt-tidedl/releases/download/v0.2.0-beta.8/TideDL-0.2.0-beta.8-source.zip) |
 | `0.2.0-beta.7` | [ARM64 APK](https://github.com/Muse-TideDL/gpt-tidedl/releases/download/v0.2.0-beta.7/TideDL-0.2.0-beta.7-arm64.apk) | [源码 ZIP](https://github.com/Muse-TideDL/gpt-tidedl/releases/download/v0.2.0-beta.7/TideDL-0.2.0-beta.7-source.zip) |
 | `0.2.0-beta.6-flow` | [ARM64 APK](https://github.com/Muse-TideDL/gpt-tidedl/releases/download/archive-history/TideDL-0.2.0-beta.6-flow-arm64.apk) | [源码 ZIP](https://github.com/Muse-TideDL/gpt-tidedl/releases/download/archive-history/TideDL-0.2.0-beta.6-flow-source.zip) |
 | `0.2.0-beta.5-glass` | [ARM64 APK](https://github.com/Muse-TideDL/gpt-tidedl/releases/download/archive-history/TideDL-0.2.0-beta.5-glass-arm64.apk) | [源码 ZIP](https://github.com/Muse-TideDL/gpt-tidedl/releases/download/archive-history/TideDL-0.2.0-beta.5-glass-source.zip) |
